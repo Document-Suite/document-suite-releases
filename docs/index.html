@@ -152,6 +152,34 @@
     .foot-links { display: flex; flex-wrap: wrap; gap: 14px; }
     .foot-links a:hover { color: var(--accent); }
 
+    
+    .changelog-scroll {
+      margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--border);
+      max-height: 220px; overflow-y: auto; padding-right: 6px;
+      font-size: 0.88rem; color: var(--text-soft);
+    }
+    .md-body p { margin: 0 0 8px; }
+    .md-body p:last-child { margin-bottom: 0; }
+    .md-body ul { margin: 0 0 8px; padding-left: 18px; display: grid; gap: 4px; }
+    .md-body h3, .md-body h4 { margin: 10px 0 6px; font-size: 0.9rem; color: var(--text); }
+    .md-body code {
+      font-family: var(--mono); font-size: 0.78rem; padding: 1px 5px;
+      border-radius: 5px; background: var(--surface); border: 1px solid var(--border);
+    }
+    dialog.cl-modal {
+      width: min(760px, 92vw); max-height: 82vh; padding: 0; border-radius: 18px;
+      border: 1px solid var(--border-strong); background: var(--surface); color: var(--text);
+      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.55);
+    }
+    dialog.cl-modal::backdrop { background: rgba(2, 6, 23, 0.72); backdrop-filter: blur(4px); }
+    .cl-modal-head {
+      position: sticky; top: 0; display: flex; justify-content: space-between; align-items: center;
+      padding: 16px 20px; background: var(--surface); border-bottom: 1px solid var(--border);
+    }
+    .cl-modal-body { padding: 18px 20px; overflow-y: auto; max-height: calc(82vh - 64px); display: grid; gap: 16px; }
+    .cl-modal-entry { padding-bottom: 14px; border-bottom: 1px solid var(--border); }
+    .cl-modal-entry:last-child { border-bottom: 0; padding-bottom: 0; }
+
     @media (max-width: 960px) {
       .hero, .grid-3, .cmd-grid, .info-grid { grid-template-columns: 1fr; }
     }
@@ -212,40 +240,24 @@
       </article>
     </section>
 
-    <section class="panel">
-      <h2>What’s Inside Document Suit (v1.2.0 Milestone)</h2>
-      <div class="info-grid">
-        <div class="info-box"><strong>PDF Utility Suite</strong>Exact KB compression (100/200 KB), PKCS#7 signature inspector, PDF Compare, Sign PDF, Batch Unlock &amp; KYC Watermarks.</div>
-        <div class="info-box"><strong>Quick Writer &amp; Print</strong>Offline rich Markdown/TXT editor, 12 templates, tables, DOCX/PDF export, and Direct Print Terminal (<code>Ctrl+P</code>).</div>
-        <div class="info-box"><strong>26-Format Image + SVG</strong>HEIC, AVIF, JXL, QOI, WebP, bidirectional SVG tracing, and Exam Photo prep—free and unlimited offline.</div>
-        <div class="info-box"><strong>QR, Calendar &amp; Focus</strong>Bulk Excel/CSV QR Studio, Tamil &amp; English festival calendar (<code>.ics</code>), Stopwatch/Pomodoro, and 12 seasonal themes.</div>
+        <section id="changelog" class="panel">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:10px;">
+        <div>
+          <h2 style="margin:0;">Release Archive &amp; Changelogs</h2>
+          <span style="font-size:0.82rem; color:var(--muted);">Compact view &mdash; expand any version or open the full log in a modal.</span>
+        </div>
+        <button id="open-full-changelog" class="btn" type="button">Read Full Changelog</button>
       </div>
+      <div id="release-history" style="color:var(--muted); font-size:0.9rem;">Loading changelog…</div>
     </section>
 
-    <section class="panel">
-      <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap;">
-        <h2 style="margin:0;">SHA-256 Integrity Verification</h2>
-        <a id="sha-download" class="btn" href="https://github.com/Document-Suit/document-suit-releases/releases/download/v1.1.2/SHA256SUMS.txt" target="_blank" rel="noopener">Download SHA256SUMS.txt ↗</a>
+    <dialog id="changelog-modal" class="cl-modal" aria-label="Full Document Suit Changelog">
+      <div class="cl-modal-head">
+        <strong>Document Suit &mdash; Complete Changelog</strong>
+        <button id="close-full-changelog" class="btn" type="button" style="padding:4px 10px;">Close ✕</button>
       </div>
-      <div class="cmd-grid">
-        <div class="cmd-box">
-          <div class="cmd-head"><span>Linux / macOS</span><button class="btn copy-btn" type="button" data-copy="sha256sum -c SHA256SUMS.txt --ignore-missing" style="padding:3px 9px; font-size:0.75rem;">Copy</button></div>
-          <code>sha256sum -c SHA256SUMS.txt --ignore-missing</code>
-        </div>
-        <div class="cmd-box">
-          <div class="cmd-head"><span>Windows PowerShell</span><button class="btn copy-btn" type="button" data-copy="Get-FileHash .\DocumentSuit-*-Windows-x64.zip -Algorithm SHA256" style="padding:3px 9px; font-size:0.75rem;">Copy</button></div>
-          <code>Get-FileHash .\DocumentSuit-*-Windows-x64.zip -Algorithm SHA256</code>
-        </div>
-      </div>
-    </section>
-
-    <section class="panel">
-      <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:12px;">
-        <h2 style="margin:0;">Release Archive &amp; Changelogs</h2>
-        <a class="btn" href="https://github.com/Document-Suit/document-suit-releases/blob/main/CHANGELOG.md" target="_blank" rel="noopener">View CHANGELOG.md ↗</a>
-      </div>
-      <div id="release-history" style="color:var(--muted); font-size:0.9rem;">Loading release history…</div>
-    </section>
+      <div id="changelog-modal-body" class="cl-modal-body"></div>
+    </dialog>
   </main>
 
   <footer class="site-footer">
@@ -331,28 +343,94 @@
         })
         .catch(() => {});
 
-      // Secondary enrichment: GitHub Release History archive
-      fetch("https://api.github.com/repos/Document-Suit/document-suit-releases/releases?per_page=8", {
-        headers: { "Accept": "application/vnd.github+json" }
-      })
-        .then((r) => (r.ok ? r.json() : null))
-        .then((list) => {
-          const hist = document.getElementById("release-history");
-          if (!hist || !Array.isArray(list) || !list.length) return;
-          hist.innerHTML = list.map((rel, i) => {
-            const date = rel.published_at ? new Date(rel.published_at).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" }) : "";
-            return `<details class="release-item"${i === 0 ? " open" : ""}>
-              <summary>
-                <span><strong>${esc(rel.name || rel.tag_name)}</strong> <span class="pill" style="margin-left:6px;">${esc(rel.tag_name)}</span></span>
-                <span style="font-size:0.82rem; color:var(--muted);">${esc(date)}</span>
-              </summary>
-              <div class="release-notes">${esc((rel.body || "Verified multi-platform release.").replace(/^\s*\*{0,2}Full Changelog\*{0,2}:.*Document_Suit\/compare\/.*$/gim, "").trim())}</div>
-            </details>`;
-          }).join("");
-        })
+      // Render CHANGELOG.md locally into compact scrollable accordions + full modal
+      const inlineMd = (line) => esc(line)
+        .replace(/`([^`]+)`/g, "<code>$1</code>")
+        .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+        .replace(/(^|[^\w])_([^_]+)_(?=[^\w]|$)/g, "$1<em>$2</em>");
+
+      const mdToHtml = (md) => {
+        const lines = String(md || "")
+          .replace(/^\s*\*{0,2}Full Changelog\*{0,2}:.*$/gim, "")
+          .split(/\r?\n/);
+        let out = "", inList = false;
+        const closeList = () => { if (inList) { out += "</ul>"; inList = false; } };
+        for (const raw of lines) {
+          const line = raw.trim();
+          if (!line) { closeList(); continue; }
+          if (/^[-*]\s+/.test(line)) {
+            if (!inList) { out += "<ul>"; inList = true; }
+            out += "<li>" + inlineMd(line.replace(/^[-*]\s+/, "")) + "</li>";
+          } else if (/^###\s+/.test(line)) {
+            closeList();
+            out += "<h3>" + inlineMd(line.replace(/^###\s+/, "")) + "</h3>";
+          } else {
+            closeList();
+            out += "<p>" + inlineMd(line) + "</p>";
+          }
+        }
+        closeList();
+        return out || "<p>Verified multi-platform release.</p>";
+      };
+
+      const parseChangelog = (md) => {
+        const parts = md.split(/^##\s+/m).slice(1);
+        return parts.map((chunk) => {
+          const [first, ...rest] = chunk.split(/\r?\n/);
+          const version = first.trim();
+          let bodyLines = rest;
+          let date = "";
+          const dateIdx = bodyLines.findIndex((l) => /^_Released:\s*.+_$/i.test(l.trim()));
+          if (dateIdx !== -1) {
+            date = bodyLines[dateIdx].trim().replace(/^_Released:\s*/i, "").replace(/_$/, "");
+            bodyLines = bodyLines.filter((_, idx) => idx !== dateIdx);
+          }
+          return { version, date, html: mdToHtml(bodyLines.join("\n").trim()) };
+        });
+      };
+
+      const renderEntries = (entries) => {
+        const hist = document.getElementById("release-history");
+        const modalBody = document.getElementById("changelog-modal-body");
+        if (!hist || !entries.length) return;
+
+        const compact = entries.slice(0, 4);
+        hist.innerHTML = compact.map((e, i) => `
+          <details class="release-item"${i === 0 ? " open" : ""}>
+            <summary>
+              <span><strong>Document Suit ${esc(e.version)}</strong> <span class="pill" style="margin-left:6px;">${esc(e.version)}</span></span>
+              <span style="font-size:0.82rem; color:var(--muted);">${esc(e.date)}</span>
+            </summary>
+            <div class="changelog-scroll md-body">${e.html}</div>
+          </details>
+        `).join("") + (entries.length > 4
+          ? `<div style="margin-top:10px; font-size:0.82rem; color:var(--muted);">Showing latest 4 of ${entries.length} releases. Click <strong>Read Full Changelog</strong> above to view all.</div>`
+          : "");
+
+        if (modalBody) {
+          modalBody.innerHTML = entries.map((e) => `
+            <div class="cl-modal-entry">
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:8px;">
+                <strong>Document Suit ${esc(e.version)}</strong>
+                <span style="font-size:0.8rem; color:var(--muted);">${esc(e.date)}</span>
+              </div>
+              <div class="md-body">${e.html}</div>
+            </div>
+          `).join("");
+        }
+      };
+
+      const modal = document.getElementById("changelog-modal");
+      document.getElementById("open-full-changelog")?.addEventListener("click", () => modal?.showModal());
+      document.getElementById("close-full-changelog")?.addEventListener("click", () => modal?.close());
+      modal?.addEventListener("click", (ev) => { if (ev.target === modal) modal.close(); });
+
+      fetch("CHANGELOG.md?ts=" + Math.floor(Date.now() / 60000))
+        .then((r) => (r.ok ? r.text() : Promise.reject()))
+        .then((md) => renderEntries(parseChangelog(md)))
         .catch(() => {
           const hist = document.getElementById("release-history");
-          if (hist) hist.textContent = "Check release-manifest.json above for the latest verified builds.";
+          if (hist) hist.textContent = "Changelog will appear here once published.";
         });
     })();
   </script>
