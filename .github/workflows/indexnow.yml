@@ -22,8 +22,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
-      SITE_HOST: document-suit.github.io
-      BASE_URL: https://document-suit.github.io/document-suit-releases
+      SITE_HOST: document-suite.github.io
+      BASE_URL: https://document-suite.github.io/document-suite-releases
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4

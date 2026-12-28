@@ -1,13 +1,13 @@
-# Document Suit (v1.1.2)
+# Document Suite (v1.1.2)
 
 **100% offline PDF suite, Exact KB compressor, PKCS#7 digital signature inspector, batch image converter, and offline QR studio** for **Android, Windows, and Linux** — zero cloud uploads, zero accounts, and zero trackers.
 
-- **Official Website & Guides:** https://document-suit.github.io/document-suit-releases/
-- **All Releases & SHA-256 Checksums:** https://github.com/Document-Suit/document-suit-releases/releases/latest
+- **Official Website & Guides:** https://document-suite.github.io/document-suite-releases/
+- **All Releases & SHA-256 Checksums:** https://github.com/Document-Suite/document-suite-releases/releases/latest
 
 ---
 
-## Upcoming Release: Document Suit v1.2.0 (January 2, 2027)
+## Upcoming Release: Document Suite v1.2.0 (January 2, 2027)
 
 > **Scheduled Launch:** **January 2, 2027** · Direct downloads below remain on **v1.1.2** until release day.
 
@@ -24,12 +24,12 @@
 
 | Platform | Package | Direct Link |
 | :--- | :--- | :--- |
-| **Android (Modern 64-bit)** | `DocumentSuit-v1.1.2-Android-arm64.apk` | [Download arm64 APK](https://github.com/Document-Suit/document-suit-releases/releases/download/v1.1.2/DocumentSuit-v1.1.2-Android-arm64.apk) |
-| **Android (Universal 32+64-bit)** | `DocumentSuit-v1.1.2-Android-universal.apk` | [Download Universal APK](https://github.com/Document-Suit/document-suit-releases/releases/download/v1.1.2/DocumentSuit-v1.1.2-Android-universal.apk) |
-| **Windows 10 / 11 (x64)** | `DocumentSuit-v1.1.2-Windows-x64.zip` | [Download Windows ZIP](https://github.com/Document-Suit/document-suit-releases/releases/download/v1.1.2/DocumentSuit-v1.1.2-Windows-x64.zip) |
-| **Linux (x86_64 Portable)** | `DocumentSuit-v1.1.2-Linux-x64.tar.gz` | [Download Linux .tar.gz](https://github.com/Document-Suit/document-suit-releases/releases/download/v1.1.2/DocumentSuit-v1.1.2-Linux-x64.tar.gz) |
-| **Linux (Snap Package)** | `DocumentSuit-v1.1.2-Linux-amd64.snap` | [Download .snap](https://github.com/Document-Suit/document-suit-releases/releases/download/v1.1.2/DocumentSuit-v1.1.2-Linux-amd64.snap) |
-| **Checksums** | `SHA256SUMS.txt` | [Verify SHA-256](https://github.com/Document-Suit/document-suit-releases/releases/download/v1.1.2/SHA256SUMS.txt) |
+| **Android (Modern 64-bit)** | `DocumentSuit-v1.1.2-Android-arm64.apk` | [Download arm64 APK](https://github.com/Document-Suite/document-suite-releases/releases/download/v1.1.2/DocumentSuit-v1.1.2-Android-arm64.apk) |
+| **Android (Universal 32+64-bit)** | `DocumentSuit-v1.1.2-Android-universal.apk` | [Download Universal APK](https://github.com/Document-Suite/document-suite-releases/releases/download/v1.1.2/DocumentSuit-v1.1.2-Android-universal.apk) |
+| **Windows 10 / 11 (x64)** | `DocumentSuit-v1.1.2-Windows-x64.zip` | [Download Windows ZIP](https://github.com/Document-Suite/document-suite-releases/releases/download/v1.1.2/DocumentSuit-v1.1.2-Windows-x64.zip) |
+| **Linux (x86_64 Portable)** | `DocumentSuit-v1.1.2-Linux-x64.tar.gz` | [Download Linux .tar.gz](https://github.com/Document-Suite/document-suite-releases/releases/download/v1.1.2/DocumentSuit-v1.1.2-Linux-x64.tar.gz) |
+| **Linux (Snap Package)** | `DocumentSuit-v1.1.2-Linux-amd64.snap` | [Download .snap](https://github.com/Document-Suite/document-suite-releases/releases/download/v1.1.2/DocumentSuit-v1.1.2-Linux-amd64.snap) |
+| **Checksums** | `SHA256SUMS.txt` | [Verify SHA-256](https://github.com/Document-Suite/document-suite-releases/releases/download/v1.1.2/SHA256SUMS.txt) |
 
 ### VirusTotal Clean Scan Reports (v1.1.2)
 
@@ -49,10 +49,10 @@
 
 ## Offline Workflow Guides
 
-- [Compress & Merge Sensitive PDFs Offline (Safe for Aadhaar & Bank Statements)](https://document-suit.github.io/document-suit-releases/offline-pdf-privacy.html)
-- [Verify PDF Digital Signatures (PKCS#7) Offline on Android, Windows & Linux](https://document-suit.github.io/document-suit-releases/verify-pdf-signature-offline.html)
-- [Free Offline Bulk QR Code Generator from Excel (.xlsx / .csv)](https://document-suit.github.io/document-suit-releases/bulk-qr-from-excel-offline.html)
-- [Compress PDF Under 100KB or 200KB Offline for Exam & Government Portals](https://document-suit.github.io/document-suit-releases/compress-pdf-under-100kb-200kb-offline.html)
-- [Stitch Front & Back of an ID Card onto One PDF Page Offline](https://document-suit.github.io/document-suit-releases/stitch-id-card-front-back-pdf-offline.html)
-- [Free Offline 9-Format Batch Image Converter (PNG, JPEG, WebP, ICO)](https://document-suit.github.io/document-suit-releases/offline-batch-image-converter.html)
-- [Privacy Policy](https://document-suit.github.io/document-suit-releases/privacy.html) · [License](https://document-suit.github.io/document-suit-releases/license.html)
+- [Compress & Merge Sensitive PDFs Offline (Safe for Aadhaar & Bank Statements)](https://document-suite.github.io/document-suite-releases/offline-pdf-privacy.html)
+- [Verify PDF Digital Signatures (PKCS#7) Offline on Android, Windows & Linux](https://document-suite.github.io/document-suite-releases/verify-pdf-signature-offline.html)
+- [Free Offline Bulk QR Code Generator from Excel (.xlsx / .csv)](https://document-suite.github.io/document-suite-releases/bulk-qr-from-excel-offline.html)
+- [Compress PDF Under 100KB or 200KB Offline for Exam & Government Portals](https://document-suite.github.io/document-suite-releases/compress-pdf-under-100kb-200kb-offline.html)
+- [Stitch Front & Back of an ID Card onto One PDF Page Offline](https://document-suite.github.io/document-suite-releases/stitch-id-card-front-back-pdf-offline.html)
+- [Free Offline 9-Format Batch Image Converter (PNG, JPEG, WebP, ICO)](https://document-suite.github.io/document-suite-releases/offline-batch-image-converter.html)
+- [Privacy Policy](https://document-suite.github.io/document-suite-releases/privacy.html) · [License](https://document-suite.github.io/document-suite-releases/license.html)

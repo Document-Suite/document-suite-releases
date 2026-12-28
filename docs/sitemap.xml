@@ -1,77 +1,77 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://document-suit.github.io/document-suit-releases/</loc>
+    <loc>https://document-suite.github.io/document-suite-releases/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://document-suit.github.io/document-suit-releases/about.html</loc>
+    <loc>https://document-suite.github.io/document-suite-releases/about.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://document-suit.github.io/document-suit-releases/contact.html</loc>
+    <loc>https://document-suite.github.io/document-suite-releases/contact.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://document-suit.github.io/document-suit-releases/offline-pdf-privacy.html</loc>
+    <loc>https://document-suite.github.io/document-suite-releases/offline-pdf-privacy.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://document-suit.github.io/document-suit-releases/compress-pdf-under-100kb-200kb-offline.html</loc>
+    <loc>https://document-suite.github.io/document-suite-releases/compress-pdf-under-100kb-200kb-offline.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://document-suit.github.io/document-suit-releases/stitch-id-card-front-back-pdf-offline.html</loc>
+    <loc>https://document-suite.github.io/document-suite-releases/stitch-id-card-front-back-pdf-offline.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://document-suit.github.io/document-suit-releases/verify-pdf-signature-offline.html</loc>
+    <loc>https://document-suite.github.io/document-suite-releases/verify-pdf-signature-offline.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://document-suit.github.io/document-suit-releases/bulk-qr-from-excel-offline.html</loc>
+    <loc>https://document-suite.github.io/document-suite-releases/bulk-qr-from-excel-offline.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://document-suit.github.io/document-suit-releases/offline-batch-image-converter.html</loc>
+    <loc>https://document-suite.github.io/document-suite-releases/offline-batch-image-converter.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://document-suit.github.io/document-suit-releases/privacy.html</loc>
+    <loc>https://document-suite.github.io/document-suite-releases/privacy.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://document-suit.github.io/document-suit-releases/terms.html</loc>
+    <loc>https://document-suite.github.io/document-suite-releases/terms.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://document-suit.github.io/document-suit-releases/refund.html</loc>
+    <loc>https://document-suite.github.io/document-suite-releases/refund.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://document-suit.github.io/document-suit-releases/cancellation.html</loc>
+    <loc>https://document-suite.github.io/document-suite-releases/cancellation.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://document-suit.github.io/document-suit-releases/delivery.html</loc>
+    <loc>https://document-suite.github.io/document-suite-releases/delivery.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://document-suit.github.io/document-suit-releases/license.html</loc>
+    <loc>https://document-suite.github.io/document-suite-releases/license.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>

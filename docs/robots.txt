@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://document-suit.github.io/document-suit-releases/sitemap.xml
+Sitemap: https://document-suite.github.io/document-suite-releases/sitemap.xml

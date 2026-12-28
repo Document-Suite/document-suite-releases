@@ -1,6 +1,6 @@
-# Document Suit Changelog
+# Document Suite Changelog
 
-All notable release notes for **Document Suit** (Android, Windows, and Linux).
+All notable release notes for **Document Suite** (Android, Windows, and Linux).
 
 ## v1.1.2
 
