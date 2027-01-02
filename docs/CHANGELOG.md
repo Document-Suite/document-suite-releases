@@ -2,6 +2,32 @@
 
 All notable release notes for **Document Suite** (Android, Windows, and Linux).
 
+## v1.2.1
+
+_Released: 2027-01-02_
+
+# Document Suite v1.2.1
+
+**Release Date:** January 2, 2027  
+**Downloads & Checksums:** [https://document-suite.github.io/document-suite-releases/](https://document-suite.github.io/document-suite-releases/)
+
+Document Suite **v1.2.1** is a mobile usability and layout polish release improving one-handed navigation and compact screen readability on Android.
+
+---
+
+### Mobile UI & Navigation Improvements
+- **Floating Circular Workspace Launcher:** Replaces the crowded bottom navigation bar on mobile viewports (< 640dp) with a bottom-center circular orb that opens a frosted-glass workspace pod with Android back-button dismissal, keyboard auto-hide, and haptic feedback — reclaiming vertical screen height across every tool.
+- **Offline Calendar Compact Layout:** Fixes the Today button right-edge clipping on narrow phone screens by moving it into the action bar alongside New Event, and switches mobile day cells to compact tiles with clean festival/event indicator dots so the full month grid stays legible without truncation.
+- **Mobile Header Polish:** Tightens top-bar action spacing so the offline hardware tier indicator displays without clipping.
+
+---
+
+## Verification
+Verify downloaded binaries against SHA256SUMS.txt:
+```bash
+sha256sum -c SHA256SUMS.txt --ignore-missing
+```
+
 ## v1.2.0
 
 _Released: 2027-01-01_

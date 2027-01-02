@@ -2,50 +2,50 @@
   "schema_version": 1,
   "product": "Document Suite",
   "channel": "stable",
-  "latest_version": "v1.2.0",
-  "published_at": "2027-01-01T16:58:08Z",
-  "release_url": "https://github.com/Document-Suite/document-suite-releases/releases/tag/v1.2.0",
-  "sha256sums_url": "https://github.com/Document-Suite/document-suite-releases/releases/download/v1.2.0/SHA256SUMS.txt",
+  "latest_version": "v1.2.1",
+  "published_at": "2027-01-02T04:08:04Z",
+  "release_url": "https://github.com/Document-Suite/document-suite-releases/releases/tag/v1.2.1",
+  "sha256sums_url": "https://github.com/Document-Suite/document-suite-releases/releases/download/v1.2.1/SHA256SUMS.txt",
   "assets": {
     "android_arm64": {
-      "name": "DocumentSuit-v1.2.0-Android-arm64.apk",
+      "name": "DocumentSuit-v1.2.1-Android-arm64.apk",
       "label": "Android ARM64 APK (Recommended)",
-      "url": "https://github.com/Document-Suite/document-suite-releases/releases/download/v1.2.0/DocumentSuit-v1.2.0-Android-arm64.apk",
-      "size_bytes": 27165623,
-      "sha256": "8950338b7cd76877735193d706ccbf4b95e5789c8cb51c3a608692841b182f26",
-      "virustotal": "https://www.virustotal.com/gui/file/8950338b7cd76877735193d706ccbf4b95e5789c8cb51c3a608692841b182f26/detection"
+      "url": "https://github.com/Document-Suite/document-suite-releases/releases/download/v1.2.1/DocumentSuit-v1.2.1-Android-arm64.apk",
+      "size_bytes": 27164815,
+      "sha256": "afb1aa718f50480b5c87b86b1cd2322616bc7feeabd4608a3ae3b3bb9880ccf0",
+      "virustotal": "https://www.virustotal.com/gui/file/afb1aa718f50480b5c87b86b1cd2322616bc7feeabd4608a3ae3b3bb9880ccf0/detection"
     },
     "android_universal": {
-      "name": "DocumentSuit-v1.2.0-Android-universal.apk",
+      "name": "DocumentSuit-v1.2.1-Android-universal.apk",
       "label": "Android Universal APK (32+64-bit)",
-      "url": "https://github.com/Document-Suite/document-suite-releases/releases/download/v1.2.0/DocumentSuit-v1.2.0-Android-universal.apk",
-      "size_bytes": 53365138,
-      "sha256": "18b744fafef973820a6629aefc328782c41ab251814ef5d3483513b3d0a7dab2",
-      "virustotal": "https://www.virustotal.com/gui/file/18b744fafef973820a6629aefc328782c41ab251814ef5d3483513b3d0a7dab2/detection"
+      "url": "https://github.com/Document-Suite/document-suite-releases/releases/download/v1.2.1/DocumentSuit-v1.2.1-Android-universal.apk",
+      "size_bytes": 53353518,
+      "sha256": "f1d81564ab1193b9c7ce1d25afee3784be2b888c6f25042650238e231a82ec04",
+      "virustotal": "https://www.virustotal.com/gui/file/f1d81564ab1193b9c7ce1d25afee3784be2b888c6f25042650238e231a82ec04/detection"
     },
     "windows_x64": {
-      "name": "DocumentSuit-v1.2.0-Windows-x64.zip",
+      "name": "DocumentSuit-v1.2.1-Windows-x64.zip",
       "label": "Windows x64 Portable ZIP",
-      "url": "https://github.com/Document-Suite/document-suite-releases/releases/download/v1.2.0/DocumentSuit-v1.2.0-Windows-x64.zip",
-      "size_bytes": 27482476,
-      "sha256": "8aa56366d85750a213a05c3fd69359c408156d5c1ec73a8a29f7801cda55462a",
-      "virustotal": "https://www.virustotal.com/gui/file/8aa56366d85750a213a05c3fd69359c408156d5c1ec73a8a29f7801cda55462a/detection"
+      "url": "https://github.com/Document-Suite/document-suite-releases/releases/download/v1.2.1/DocumentSuit-v1.2.1-Windows-x64.zip",
+      "size_bytes": 27481445,
+      "sha256": "ba625ec39d185b5ff189c21f75faff324dc8f25103b0836f38461d6c58ca50e4",
+      "virustotal": "https://www.virustotal.com/gui/file/ba625ec39d185b5ff189c21f75faff324dc8f25103b0836f38461d6c58ca50e4/detection"
     },
     "linux_x64": {
-      "name": "DocumentSuit-v1.2.0-Linux-x64.tar.gz",
+      "name": "DocumentSuit-v1.2.1-Linux-x64.tar.gz",
       "label": "Linux x64 Tarball (.tar.gz)",
-      "url": "https://github.com/Document-Suite/document-suite-releases/releases/download/v1.2.0/DocumentSuit-v1.2.0-Linux-x64.tar.gz",
-      "size_bytes": 26661033,
-      "sha256": "806d0ed3aae94cd2bf9b903b27c275bc7d948fac187bce81b75ea77abb8c4519",
-      "virustotal": "https://www.virustotal.com/gui/file/806d0ed3aae94cd2bf9b903b27c275bc7d948fac187bce81b75ea77abb8c4519/detection"
+      "url": "https://github.com/Document-Suite/document-suite-releases/releases/download/v1.2.1/DocumentSuit-v1.2.1-Linux-x64.tar.gz",
+      "size_bytes": 26659411,
+      "sha256": "e80177e23f19fb8fad7c3871c017b810b4a8d5483ff7964f6c3abb806f73752b",
+      "virustotal": "https://www.virustotal.com/gui/file/e80177e23f19fb8fad7c3871c017b810b4a8d5483ff7964f6c3abb806f73752b/detection"
     },
     "linux_snap": {
-      "name": "DocumentSuit-v1.2.0-Linux-amd64.snap",
+      "name": "DocumentSuit-v1.2.1-Linux-amd64.snap",
       "label": "Linux amd64 Snap (.snap)",
-      "url": "https://github.com/Document-Suite/document-suite-releases/releases/download/v1.2.0/DocumentSuit-v1.2.0-Linux-amd64.snap",
-      "size_bytes": 22294528,
-      "sha256": "967aea557f84e9b90dd03d5418f031c9d5e7488c894e58055d01fb1de57750ae",
-      "virustotal": "https://www.virustotal.com/gui/file/967aea557f84e9b90dd03d5418f031c9d5e7488c894e58055d01fb1de57750ae/detection"
+      "url": "https://github.com/Document-Suite/document-suite-releases/releases/download/v1.2.1/DocumentSuit-v1.2.1-Linux-amd64.snap",
+      "size_bytes": 22290432,
+      "sha256": "f351d0266b7486f624a43193c73093544dead912ad839894a3db70606ab3ae9c",
+      "virustotal": "https://www.virustotal.com/gui/file/f351d0266b7486f624a43193c73093544dead912ad839894a3db70606ab3ae9c/detection"
     }
   }
 }
